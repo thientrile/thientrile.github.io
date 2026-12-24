@@ -54,6 +54,7 @@
   <img height="28" src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/go/go-original.svg" alt="Go" title="Go" />
   <img height="28" src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/html5/html5-original.svg" alt="HTML" title="HTML" />
   <img height="28" src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/python/python-original.svg" alt="Python" title="Python" />
+  <img height="28" src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/bash/bash-original.svg" alt="Shell" title="Shell" />
   <img height="28" src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/php/php-original.svg" alt="PHP" title="PHP" />
 </p>
 <!--TECH_TOOLBOX:END-->
@@ -64,7 +65,8 @@
 <!--FEATURED_PROJECTS:START-->
 | Project | Tech | ⭐ | Updated | Description |
 |---------|------|----|---------|-------------|
-| **[thientrile.github.io](https://github.com/thientrile/thientrile.github.io)** | JavaScript |  | 2026-12-22 |  |
+| **[vo-nho-cai-dat](https://github.com/thientrile/vo-nho-cai-dat)** | Shell |  | 2026-12-23 | Trình cài Cô Vợ Nhỏ trên Termux |
+| **[thientrile.github.io](https://github.com/thientrile/thientrile.github.io)** | JavaScript |  | 2026-12-23 |  |
 | **[MasterDownloader-releases](https://github.com/thientrile/MasterDownloader-releases)** | Python |  | 2026-12-14 | Bản phát hành Windows của MasterDownloader (mã nguồn private) |
 | **[herdr-gh-watch](https://github.com/thientrile/herdr-gh-watch)** | Python |  | 2026-11-21 | herdr plugin: GitHub webhooks (reviews, comments, CI, merges) notify the agent working … |
 | **[exif-remover](https://github.com/thientrile/exif-remover)** | Python |  | 2026-11-17 | Offline metadata remover (EXIF/GPS/XMP/IPTC/C2PA) for images, video and PDF; Windows ap… |
