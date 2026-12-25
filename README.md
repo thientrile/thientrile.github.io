@@ -65,8 +65,8 @@
 <!--FEATURED_PROJECTS:START-->
 | Project | Tech | ⭐ | Updated | Description |
 |---------|------|----|---------|-------------|
+| **[thientrile.github.io](https://github.com/thientrile/thientrile.github.io)** | JavaScript |  | 2026-12-24 |  |
 | **[vo-nho-cai-dat](https://github.com/thientrile/vo-nho-cai-dat)** | Shell |  | 2026-12-23 | Trình cài Cô Vợ Nhỏ trên Termux |
-| **[thientrile.github.io](https://github.com/thientrile/thientrile.github.io)** | JavaScript |  | 2026-12-23 |  |
 | **[MasterDownloader-releases](https://github.com/thientrile/MasterDownloader-releases)** | Python |  | 2026-12-14 | Bản phát hành Windows của MasterDownloader (mã nguồn private) |
 | **[herdr-gh-watch](https://github.com/thientrile/herdr-gh-watch)** | Python |  | 2026-11-21 | herdr plugin: GitHub webhooks (reviews, comments, CI, merges) notify the agent working … |
 | **[exif-remover](https://github.com/thientrile/exif-remover)** | Python |  | 2026-11-17 | Offline metadata remover (EXIF/GPS/XMP/IPTC/C2PA) for images, video and PDF; Windows ap… |
