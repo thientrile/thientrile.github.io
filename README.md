@@ -65,7 +65,7 @@
 <!--FEATURED_PROJECTS:START-->
 | Project | Tech | ⭐ | Updated | Description |
 |---------|------|----|---------|-------------|
-| **[thientrile.github.io](https://github.com/thientrile/thientrile.github.io)** | JavaScript |  | 2026-12-24 |  |
+| **[thientrile.github.io](https://github.com/thientrile/thientrile.github.io)** | JavaScript |  | 2026-12-25 |  |
 | **[vo-nho-cai-dat](https://github.com/thientrile/vo-nho-cai-dat)** | Shell |  | 2026-12-23 | Trình cài Cô Vợ Nhỏ trên Termux |
 | **[MasterDownloader-releases](https://github.com/thientrile/MasterDownloader-releases)** | Python |  | 2026-12-14 | Bản phát hành Windows của MasterDownloader (mã nguồn private) |
 | **[herdr-gh-watch](https://github.com/thientrile/herdr-gh-watch)** | Python |  | 2026-11-21 | herdr plugin: GitHub webhooks (reviews, comments, CI, merges) notify the agent working … |
