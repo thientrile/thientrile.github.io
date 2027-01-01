@@ -65,7 +65,7 @@
 <!--FEATURED_PROJECTS:START-->
 | Project | Tech | ⭐ | Updated | Description |
 |---------|------|----|---------|-------------|
-| **[thientrile.github.io](https://github.com/thientrile/thientrile.github.io)** | JavaScript |  | 2026-12-30 |  |
+| **[thientrile.github.io](https://github.com/thientrile/thientrile.github.io)** | JavaScript |  | 2026-12-31 |  |
 | **[MasterDownloader-releases](https://github.com/thientrile/MasterDownloader-releases)** | Python |  | 2026-12-28 | Bản phát hành Windows của MasterDownloader (mã nguồn private) |
 | **[vo-nho-cai-dat](https://github.com/thientrile/vo-nho-cai-dat)** | Shell |  | 2026-12-23 | Trình cài Cô Vợ Nhỏ trên Termux |
 | **[herdr-gh-watch](https://github.com/thientrile/herdr-gh-watch)** | Python |  | 2026-11-21 | herdr plugin: GitHub webhooks (reviews, comments, CI, merges) notify the agent working … |
@@ -96,7 +96,7 @@
 
 ## 🗓️ Timeline
 <!--TIMELINE:START-->
-### 2026
+### 2027
 - 🧩 **2024 – Now** — University – Bachelor in Information Technology
 
 ### 2024
